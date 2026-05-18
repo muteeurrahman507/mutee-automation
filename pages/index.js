@@ -7,7 +7,6 @@ const contact = {
   calendly: 'https://calendly.com/muteeurrehman720',
   linkedin: 'https://www.linkedin.com/in/youtubepromotionexpert/',
   x: 'https://x.com/muteeautomation?s=21',
-  whatsapp: 'https://wa.me/923007006495',
 }
 
 const SITE_URL = 'https://muteeautomation.com'
@@ -493,9 +492,6 @@ export default function Home() {
                 <a href={contact.x} target="_blank" rel="noreferrer" aria-label="X / Twitter">
                   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4.2l4.1 5.3L16.9 4H21l-6.3 8.1L21 20h-4.2l-4.5-5.8L7.7 20H3.6l6.7-8.5L4 4Zm9.8 11.4 1.3 1.7H18l-3-4-1.2 1.5Z"/></svg>
                 </a>
-                <a href={contact.whatsapp} target="_blank" rel="noreferrer" aria-label="WhatsApp">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a9.9 9.9 0 0 0-8.6 14.8L2 22l5.4-1.4A9.9 9.9 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3.2.8.8-3.1-.2-.3A8 8 0 1 1 12 20Zm4.6-5.7c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1l-.7.8c-.1.2-.3.2-.5.1-.8-.3-1.6-.9-2.2-1.5-.7-.7-1.2-1.5-1.5-2.2-.1-.2 0-.4.1-.5l.6-.7c.2-.2.2-.4.1-.6-.1-.2-.7-1.4-.8-1.6-.1-.2-.3-.2-.5-.2h-.7c-.2 0-.5.1-.7.3-.2.2-.8.8-.8 1.8s.8 2.1.9 2.3c.1.2 1.3 2 3.2 3.1.5.3.9.5 1.2.6.6.2 1.1.2 1.5.1.5-.1 1.2-.6 1.4-1.1.2-.5.2-1 .1-1.1-.1-.1-.3-.2-.5-.3Z"/></svg>
-                </a>
                 <a href="#packages" aria-label="View Packages">
                   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5 12 3l8 4.5V16l-8 5-8-5V7.5Zm8 1.4L8.3 6.7 5.5 8.3 12 12l6.5-3.7-2.8-1.6L12 8.9ZM6 10.2V15l5 3.1v-4.9l-5-3Zm12 0-5 3.2V18l5-3.1v-4.7Z"/></svg>
                 </a>
@@ -537,12 +533,6 @@ export default function Home() {
         </div>
       </footer>
 
-      <a className="whatsapp-fab" href={contact.whatsapp} target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp">
-        <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
-          <path d="M19.11 17.13c-.28-.14-1.64-.8-1.9-.89-.26-.1-.45-.14-.64.14-.18.28-.73.89-.9 1.07-.16.18-.33.2-.61.07-.28-.14-1.17-.43-2.22-1.37-.82-.73-1.37-1.63-1.53-1.91-.16-.28-.02-.43.12-.57.13-.13.28-.33.42-.49.14-.16.18-.28.28-.47.09-.18.05-.35-.02-.49-.07-.14-.64-1.54-.88-2.1-.23-.55-.47-.48-.64-.49h-.55c-.18 0-.47.07-.72.35s-.96.94-.96 2.3c0 1.36.98 2.67 1.11 2.86.14.18 1.95 2.98 4.74 4.17.66.29 1.17.46 1.57.59.66.21 1.26.18 1.74.11.53-.08 1.64-.67 1.87-1.33.23-.66.23-1.22.16-1.34-.07-.11-.26-.18-.54-.32Z" fill="currentColor"/>
-          <path d="M16.02 3C8.83 3 3 8.83 3 16.02c0 2.31.61 4.57 1.77 6.56L3 29l6.62-1.73a12.94 12.94 0 0 0 6.4 1.66c7.19 0 13.02-5.83 13.02-13.02C29.04 8.83 23.21 3 16.02 3Zm0 23.59c-2.1 0-4.16-.56-5.97-1.63l-.43-.26-3.93 1.03 1.05-3.83-.28-.44a10.85 10.85 0 0 1-1.72-5.83c0-6 4.88-10.88 10.88-10.88 6 0 10.88 4.88 10.88 10.88 0 6-4.88 10.96-10.48 10.96Z" fill="currentColor"/>
-        </svg>
-      </a>
     </>
   )
 }

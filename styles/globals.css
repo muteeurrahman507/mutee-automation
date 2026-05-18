@@ -818,31 +818,6 @@ video {
   margin: 0;
 }
 
-.whatsapp-fab {
-  position: fixed;
-  right: 18px;
-  bottom: 18px;
-  z-index: 60;
-  width: 58px;
-  height: 58px;
-  border-radius: 50%;
-  background: #25d366;
-  color: #fff;
-  text-decoration: none;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 800;
-  letter-spacing: 0.03em;
-  box-shadow: 0 16px 30px rgba(37, 211, 102, 0.35);
-  animation: floatPulse 2.2s ease-in-out infinite;
-}
-
-.whatsapp-fab svg {
-  width: 24px;
-  height: 24px;
-}
-
 .reveal-on-scroll {
   opacity: 0;
   transform: translateY(20px);
@@ -1017,12 +992,6 @@ video {
     grid-template-columns: 1fr;
   }
 
-  .whatsapp-fab {
-    width: 54px;
-    height: 54px;
-    right: 14px;
-    bottom: 14px;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
